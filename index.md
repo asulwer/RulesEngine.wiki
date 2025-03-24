@@ -43,7 +43,7 @@ RulesEngine is a highly extensible library to build rule based system using C# e
 
 
 ## Installation
-Nuget package: [![nuget](https://img.shields.io/nuget/dt/RulesEngine)](https://www.nuget.org/packages/RulesEngine/)
+Nuget package: [![nuget](https://img.shields.io/nuget/dt/RulesEngineEx)](https://www.nuget.org/packages/RulesEngineEx/)
 
 ## Basic Usage
 ### Create a workflow file with rules

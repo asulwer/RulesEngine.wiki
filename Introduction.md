@@ -3,18 +3,18 @@ While building any application, the crux or the core part of it is always busine
 
 In this library, we have abstracted the rules so that the core logic is always maintained while the rules change can happen in an easy way without changing the code base. Also, the input to the system is dynamic in nature so the model need not be defined in the system. It can be sent as an expando object or any other typed object and the system will be able to handle it. 
 
-These all features make this library highly configurable and extensible as shown in [Getting Started with Rules Engine](https://github.com/microsoft/RulesEngine/wiki/Getting-Started).
+These all features make this library highly configurable and extensible as shown in [Getting Started with Rules Engine](https://github.com/asulwer/RulesEngine/wiki/Getting-Started).
 
 
 ### How it works
 
-![](https://github.com/microsoft/RulesEngine/blob/main/assets/BlockDiagram.png)
+![](https://github.com/asulwer/RulesEngine/blob/main/assets/BlockDiagram.png)
 
 Here. there are multiple actors/component involved.
 ##### Rules Engine
 This component is the Rules Engine library/NuGet package being referenced by the developer.
 ##### Rules Store
-As shown in [Rules Schema](https://github.com/microsoft/RulesEngine/wiki/Getting-Started#rules-schema), we need rules in a particular format for the library to work. While the rules structure is rigid, the data itself can be stored in any component and can be accessed in any form the developer chooses. It can be stored in the form of json files in file structure or blob, or as documents in cosmos db, or any database, azure app configuration or any other place the developer thinks is going to be appropriate based on the project requirements. 
+As shown in [Rules Schema](https://github.com/asulwer/RulesEngine/wiki/Getting-Started#rules-schema), we need rules in a particular format for the library to work. While the rules structure is rigid, the data itself can be stored in any component and can be accessed in any form the developer chooses. It can be stored in the form of json files in file structure or blob, or as documents in cosmos db, or any database, azure app configuration or any other place the developer thinks is going to be appropriate based on the project requirements. 
 ##### Input
 The input(s) for the system can be taken from any place as well like user input, blobs, databases, service bus or any other system. 
 ##### Wrapper
